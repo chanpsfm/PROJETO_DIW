@@ -17,7 +17,6 @@ import {
 } from '@mui/material';
 
 import Logo from '../img/Logo.png';
-import estrela from '../img/estrela.webp';
 import { WhatsApp } from '../style-icon-svg';
 
 const Navbar = () => {
@@ -46,17 +45,15 @@ const Navbar = () => {
   };
 
   const NavbarStyle1 = {
-    backgroundImage: `url(${estrela})`,
-    backgroundColor: "transparent",
+    backgroundColor: "black",
     color: "#ffffff",
     transition: "all 0.5s ease;",
-    height: "4.5em",
+    height: "4em",
   };
 
   const changeBackground = () => {
     if (window.scrollY >= 80) {
       setNavbar(true);
-      console.log("oi");
     } else {
       setNavbar(false);
     }
@@ -243,7 +240,7 @@ const Navbar = () => {
               sx={{
                 flexGrow: 1,
                 display: { xs: 'none', md: 'flex' },
-                ml: "80vh"
+                justifyContent: "flex-end",
               }}
             >
               <Link
@@ -258,7 +255,6 @@ const Navbar = () => {
                   sx={{
                     mr: "1em",
                     ml: "2em",
-                    textAlign: "center",
                     fontSize: "1em",
                     cursor: "pointer",
                     fontWeight: "bold",
@@ -283,7 +279,6 @@ const Navbar = () => {
                 <Typography
                   sx={{
                     mr: "1em",
-                    textAlign: "center",
                     fontSize: "1em",
                     cursor: "pointer",
                     fontWeight: "bold",
@@ -308,7 +303,6 @@ const Navbar = () => {
                 <Typography
                   sx={{
                     mr: "1em",
-                    textAlign: "center",
                     fontSize: "1em",
                     cursor: "pointer",
                     fontWeight: "bold",
@@ -333,7 +327,6 @@ const Navbar = () => {
                 <Typography
                   sx={{
                     mr: "1em",
-                    textAlign: "center",
                     fontSize: "1em",
                     cursor: "pointer",
                     fontWeight: "bold",
@@ -358,7 +351,6 @@ const Navbar = () => {
                 <Typography
                   sx={{
                     mr: "1em",
-                    textAlign: "center",
                     fontSize: "1em",
                     cursor: "pointer",
                     fontWeight: "bold",

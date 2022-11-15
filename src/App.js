@@ -11,16 +11,17 @@ import ContentBox from './components/Screens/contentBox';
 import Whatsapp from './components/Screens/Whatsapp';
 import OmegaIs from './components/Screens/information/whatIsOmega';
 import WhyOmega from './components/Screens/information/whyOmega';
-// import Client from './components/Client/client';
+import { CarrousselImages } from './components/carousel-images';
+import { MenuMobile } from './components/nav/navBarMob';
 
 import * as React from 'react';
 
 function App() {
   return (
     <>
-      <Navbar />
+      <MenuMobile />
       <Home id="home" />
-      <Whatsapp />
+      {/* <Whatsapp /> */}
       <About id="company" />
       {/* <Information2 /> */}
       <Product />
@@ -28,7 +29,7 @@ function App() {
       <OmegaIs />
       <WhyOmega />
       <ContentBox id="methodology"/>
-      <Client />
+      <CarrousselImages />                                                
       <Footer id="footer" />
     </>
   );

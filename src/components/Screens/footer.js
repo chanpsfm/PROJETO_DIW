@@ -9,7 +9,7 @@ import { Instagram as InstagramIcon } from '../style-icon-svg';
 import { WhatsApp as WhatsAppIcon } from '../style-icon-svg';
 import { MapPin } from '../style-icon-svg';
 
-import estrela from '../img/estrela.webp'
+import {Link as Links} from '@mui/material';
 
 const Footer = ( {id} ) => {
 
@@ -19,14 +19,14 @@ const Footer = ( {id} ) => {
   console.log(currentYear); //2022
 
   return (
-    <Box id={id} >
+    <Box id={id}>
       <Grid
         container spacing={3}
         sx={{ 
           color: "white", 
           backgroundColor:"#191918",
           textAlign: "center",  
-          py:"2em"
+          py:"5em",
         }}
       >
         <Grid  item md={3} xs={12}>
@@ -103,33 +103,38 @@ const Footer = ( {id} ) => {
               </Typography>
             </Link>
         </Grid>
-        <Grid  item md={3} xs={12}>
+        <Grid item md={3} xs={12}>
           <Typography
             sx={{
               fontSize:"1.3em",
               textAlign: "center", 
-              fontWeight:"bold"
+              fontWeight:"bold",
             }}
           >
             Endereço
           </Typography>
+          <Links 
+            href='https://www.google.com/maps/place/Digital+Software+Solutions/@-20.2104939,-50.9305474,17z/data=!4m5!3m4!1s0x9499c703590227cb:0x308ae97157fda6ab!8m2!3d-20.2091674!4d-50.929538?hl=pt-BR'
+            target="_blank"
+            sx={{
+              textDecoration:"none",
+              color:"inherit",
+            }}
+          >
             <Typography
               sx={{
                 fontSize:"1em",
                 '&:hover': {
                   transition:"0.5s",
+                  color:"#d1201a",
                 },
               }}
             >
               Núcleo Tecnológico
               Santa Fé do Sul - SP
-              <a 
-                href='https://www.google.com/maps/place/Digital+Software+Solutions/@-20.2104939,-50.9305474,17z/data=!4m5!3m4!1s0x9499c703590227cb:0x308ae97157fda6ab!8m2!3d-20.2091674!4d-50.929538?hl=pt-BR'
-                target="_blank"
-              >
-                <MapPin />
-              </a>
+              <MapPin />
             </Typography>
+          </Links>
         </Grid>
         <Grid
           item md={3} xs={12}

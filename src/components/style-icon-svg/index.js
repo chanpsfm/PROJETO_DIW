@@ -79,10 +79,7 @@ cursor: pointer;
 width: 0.8em;
 height: 0.8em;
 color: white;
-&:hover {
-  transition: 0.5s;
-  color:#d1201a;
-}
+
 `
 ;
 

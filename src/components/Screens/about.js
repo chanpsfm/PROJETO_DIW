@@ -44,8 +44,6 @@ const About = ( { id } ) => {
                     >
                         <Lottie 
                         options={defaultOptions}
-                        height={300}
-                        width={400}
                         />
                     </Box>
                 </Grid>
@@ -61,6 +59,7 @@ const About = ( { id } ) => {
                             textAlign:"",
                             fontWeight:"bold",
                             color:"#921612",
+                            mt:{ xs:"0em" , md:"2.3em"}
                         }}
                     > 
                         Saiba mais sobre nós

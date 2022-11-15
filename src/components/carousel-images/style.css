@@ -1,0 +1,23 @@
+.rec-dot_active {
+    background-color: transparent !important;
+    box-shadow: 0 0 1px 3px #921612 !important;
+}
+.rec-dot:focus,
+.rec-dot:hover {
+    box-shadow: 0 0 1px 3px gray !important;
+}
+.rec-dot_active:focus,
+.rec-dot_active:hover {
+    background-color: transparent !important;
+    box-shadow: 0 0 1px 3px #921612 !important;
+}
+
+.rec-arrow {
+    background-color: transparent !important;
+    transition: all 0.3s ease;
+    color:#921612 !important;
+}
+
+.rec-arrow:hover:not(:disabled) {
+    transform: scale(1.2);
+}

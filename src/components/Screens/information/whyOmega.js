@@ -22,51 +22,48 @@ const WhyOmega = () => {
                 backgroundColor:"#f8f9fa",
             }}
         >
-            <Grid container spacing={3}>
-            <Grid
-                    item xs={12} md={6}
-                    sx={{
-                        mt:"-3em",
-                    }}
-                >
-                    <Lottie 
-                        options={defaultOptions}
-                        height={470}
-                        width={470}
-                    />
-                </Grid>
-            <Grid 
-                    item xs={12} md={5}
-                    sx={{
-                        mt:"2em",
-                    }}
-                >
-                    <Typography 
+            <Container>
+                <Grid container spacing={3}>
+                    <Grid
+                        item xs={12} md={6}
+                    >
+                         <Lottie 
+                            options={defaultOptions}
+                        />
+                    </Grid> 
+                    <Grid 
+                        item xs={12} md={5}
                         sx={{
-                            fontSize:"2em",
-                            textAlign:"justify",
-                            fontWeight:"bold",
-                            color:"#921612",
-                            mt:{xs:"0em" , md:"1em"},
+                            mt:"2em",
                         }}
-                    > 
-                        Por que usar?
-                    </Typography>
-                    <Typography
+                    >
+                        <Typography 
                             sx={{
+                                fontSize:"2em",
                                 textAlign:"justify",
-                                fontSize:"1.3em",
-                                mb:"3em",
-                                color:"#515554",
-                                mt:{xs:"0em" , md:"1em"},
+                                fontWeight:"bold",
+                                color:"#921612",
+                                mt:{xs:"0em" , md:"2.3em"},
                             }}
-                        >
-                            A utilização do sistema OMEGA trás benefícos como a redução de
-                            custos, melhoria de produtividade, melhoria na estrutura organizacional,
-                            otimização, melhoria na adaptação, redução de burocrácia
+                        > 
+                            Por que usar?
                         </Typography>
+                        <Typography
+                                sx={{
+                                    textAlign:"justify",
+                                    fontSize:"1.3em",
+                                    mb:"3em",
+                                    color:"#515554",
+                                    mt:{xs:"0em" , md:"1em"},
+                                }}
+                            >
+                                A utilização do sistema OMEGA trás benefícos como a redução de
+                                custos, melhoria de produtividade, melhoria na estrutura organizacional,
+                                otimização, melhoria na adaptação, redução de burocrácia
+                            </Typography>
+                    </Grid>
                 </Grid>
-            </Grid>
+            </Container>
         </Box>
     );
 }
