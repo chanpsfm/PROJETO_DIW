@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/static/css/main.7bd49b78.css",
+    "main.js": "/static/js/main.91bda2e3.js",
+    "static/media/imagem": "/static/media/imagem.719c1942fa9ae7a891f0",
+    "static/media/InterfaceOmega.png": "/static/media/InterfaceOmega.54443d25585ada3dba62.png",
+    "static/media/OMEGA": "/static/media/OMEGA.52a76281256073850b7a",
+    "static/media/cliente8.png": "/static/media/cliente8.685e67cdd2e566cd1151.png",
+    "static/media/cliente6.png": "/static/media/cliente6.332e0e91901dbd75e162.png",
+    "static/media/cliente11.png": "/static/media/cliente11.3f6547ba908397c2c45f.png",
+    "static/media/cliente7.png": "/static/media/cliente7.c387e3b363f6e5c3f7fd.png",
+    "index.html": "/index.html",
+    "main.7bd49b78.css.map": "/static/css/main.7bd49b78.css.map",
+    "main.91bda2e3.js.map": "/static/js/main.91bda2e3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7bd49b78.css",
+    "static/js/main.91bda2e3.js"
+  ]
+}

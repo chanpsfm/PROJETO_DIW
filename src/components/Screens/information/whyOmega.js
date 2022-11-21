@@ -3,7 +3,6 @@ import { Grid, Typography, Container, Box } from '@mui/material';
 
 import Lottie from 'react-lottie'
 import graphicAnimation from '../../animations/graphicAnimation.json';
-import userAnimation from '../../animations/userAnimation.json';
 
 const WhyOmega = () => {
 

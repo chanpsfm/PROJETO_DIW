@@ -1,6 +1,5 @@
 import * as React from 'react';
-import { Box, Grid, keyframes, Typography } from '@mui/material';
-import { useState } from 'react';
+import { Box, Grid, Typography } from '@mui/material';
 
 const ContentBox = ( {id} ) => {
 

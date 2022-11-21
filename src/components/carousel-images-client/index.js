@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 
 import Carousel from "react-elastic-carousel";
 
@@ -6,15 +6,7 @@ import OMEGA from "../img/OMEGA";
 import InterfaceOmega from "../img/InterfaceOmega.png";
 
 import {
-  Container,
-  IconButton,
-  Typography,
   Box,
-  Grid,
-  useTheme,
-  useMediaQuery,
-  Card,
-  CardMedia,
 } from "@mui/material";
 
 const breakPoints = [
@@ -30,17 +22,6 @@ export const CarrousselImagesClient = (props) => {
 
   const { id } = props;
 
-  const itemData = [
-    {
-      img: 'lista1.src',
-      title: 'Breakfast',
-    },
-    {
-      img: 'https://images.unsplash.com/photo-1551782450-a2132b4ba21d',
-      title: 'Burger',
-    },
-  ];
-
   const imgStyled = {
     width: "100%",
     height: "100%",
@@ -50,10 +31,6 @@ export const CarrousselImagesClient = (props) => {
     backgroundSize: "cover",
     py: 2,
     transition: "all 0.3s ease;",
-    // "&:hover":{
-    //   py: 0,
-    //   transform: 'scale(1.5)',
-    // }
   };
 
   return (
@@ -68,16 +45,6 @@ export const CarrousselImagesClient = (props) => {
       <Carousel breakPoints={breakPoints}>
         <Box sx={imgStyled} component="img" src={OMEGA} />
         <Box sx={imgStyled} component="img" src={InterfaceOmega} />
-        {/* <Box sx={imgStyled} component="img" src={OMEGA} />
-        <Box sx={imgStyled} component="img" src={OMEGA} />
-        <Box sx={imgStyled} component="img" src={OMEGA} />
-        <Box sx={imgStyled} component="img" src={OMEGA} />
-        <Box sx={imgStyled} component="img" src={OMEGA} />
-        <Box sx={imgStyled} component="img" src={OMEGA} />
-        <Box sx={imgStyled} component="img" src={OMEGA} />
-        <Box sx={imgStyled} component="img" src={OMEGA} />
-        <Box sx={imgStyled} component="img" src={OMEGA} />
-        <Box sx={imgStyled} component="img" src={OMEGA} /> */}
       </Carousel>
     </Box>
   );
