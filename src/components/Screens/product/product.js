@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { Grid, Container, Typography, Box } from '@mui/material';
 
-import { Trolleys, Retails, Cows } from '../style-icon-svg/index.js';
+import { Trolleys, Retails, Cows } from '../../style-icon-svg/index.js';
 
 const Product = () => {
   return (

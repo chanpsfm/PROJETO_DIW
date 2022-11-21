@@ -3,30 +3,24 @@ import styled, { css} from "styled-components";
 
 
 export const ButtonNavBar = styled.button`
-  margin-top: 0.6em;
-  margin-left: 2em;
   border-radius: 0.5em;
-  background: #003554;
+  background: transparent;
   color: white;
-  border: 1px solid #003554;
+  border: 1px solid white;
   height: 3.2em;
+  margin-top:5em;
   width: 13em;
-  font-family: "Standard Medium Font Family";
-  transition: 0.3s;
+  transition: 0.5s;
   &:hover {
-    background: #006494;
+    background: #d1201a;
     transition: 0.3s;
-    border-color: #006494;
+    border-color: #d1201a;
     cursor: pointer;
   }
-  @media (max-width: 700px) {
-    display: none;
-  }
-
+  
   a{
     text-decoration: none;
     color: white;
-    font-family: "Standard Medium Font Family";
   }
 `;
 
@@ -39,7 +33,6 @@ export const ButtonNavBarActive = styled.button`
   border: 1px solid #ffffff;
   height: 3.2em;
   width: 13em;
-  font-family: "Standard Medium Font Family";
   transition: 0.3s;
   &:hover {
     background: #006494;
@@ -56,14 +49,13 @@ export const ButtonNavBarActive = styled.button`
   a{
     text-decoration: none;
     color: white;
-    font-family: "Standard Medium Font Family";
   }
 `;
 
 export const MenuItem = styled.div`
   margin-top: 1.15em;
-  font-family: "Standard Bold Font Family";
   text-transform: uppercase;
+  font-weight: bold;
   cursor: pointer;
   border-bottom: 2px solid rgba(0, 0, 0, 0.0);
   transition: 0.3s;
@@ -85,8 +77,8 @@ export const MenuItem = styled.div`
 
 export const MenuItemActive = styled.div`
   margin-top: 1.1em;
-  font-family: "Standard Bold Font Family";
   text-transform: uppercase;
+  font-weight: bold;
   cursor: pointer;
   // border-bottom: 2px solid #006494;
   border-bottom: 2px solid rgba(0, 0, 0, 0.0);
@@ -104,11 +96,8 @@ export const MenuItemActive = styled.div`
 `;
 
 export const Logo = styled.img`
-  max-width: 180px;
-  height: auto;
-  width: 6em;
-  height: 4em;
   cursor: pointer;
+  margin-top:0.5em;
 `;
 
 export const NavbarExtendedContainer = styled.div`
@@ -116,7 +105,6 @@ export const NavbarExtendedContainer = styled.div`
   flex-direction: column;
   align-items: center;
   width: 100%;
-
   color: white;
   @media (min-width: 700px){
       display:none;
@@ -150,6 +138,7 @@ color: white;
 export const Container = styled.section`
   position: fixed;
   backdrop-filter: blur(3px);
+  font-weight: bold;
   width: 100%;
   height: 100%;
   top: 0;
@@ -160,7 +149,7 @@ export const Container = styled.section`
   display: flex;
   align-items: center;
   justify-content: center;
-  background : #003554;
+  background : black;
   opacity: 0;
   pointer-events: none;
   transform: translateY(50px);
@@ -188,7 +177,6 @@ export const Container = styled.section`
   nav a {
     text-decoration: none;
     color: white;
-    font-family: "Standard Bold Font Family";
     font-size: 1em
   }
 

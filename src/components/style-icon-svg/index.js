@@ -12,7 +12,9 @@ export const Trolleys = styled(Trolley)`
   width: 3.5em;
   height: 3.5em;
   color: #d1201a;
+  transition: 0.5s;
   &:hover {
+    transition: 0.5s;
     color: #921612;
   }
   `
@@ -22,7 +24,9 @@ export const Retails = styled(Retail)`
   width: 3.5em;
   height: 3.5em;
   color: #d1201a;
+  transition: 0.5s;
   &:hover {
+    transition: 0.5s;
     color: #921612;
   }
   `
@@ -32,7 +36,9 @@ export const Cows = styled(Cow)`
   width: 3.5em;
   height: 3.5em;
   color: #d1201a;
+  transition: 0.5s;
   &:hover {
+    transition: 0.5s;
     color: #921612;
   }
   `
@@ -43,6 +49,7 @@ cursor: pointer;
 width: 0.8em;
 height: 0.8em;
 color: white;
+transition: 0.5s;
 &:hover {
   transition: 0.5s;
   color:#1873eb;
@@ -55,6 +62,7 @@ cursor: pointer;
 width:0.8em;
 height: 0.8em;
 color: white;
+transition: 0.5s;
 &:hover {
   transition: 0.5s;
   color:#d52269;
@@ -67,6 +75,7 @@ cursor: pointer;
 width: 0.8em;
 height:0.8em;
 color: white;
+transition: 0.5s;
 &:hover {
   transition: 0.5s;
   color:#49c354;
@@ -79,7 +88,10 @@ cursor: pointer;
 width: 0.8em;
 height: 0.8em;
 color: white;
-
+&:hover {
+  transition: 0.5s;
+  color:#921612;
+}
 `
 ;
 

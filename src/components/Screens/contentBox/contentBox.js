@@ -3,23 +3,6 @@ import { Box, Grid, keyframes, Typography } from '@mui/material';
 import { useState } from 'react';
 
 const ContentBox = ( {id} ) => {
-    
-
-    const shadowPop = keyframes`
-                0% {
-                    -webkit-box-shadow: 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e;
-                            box-shadow: 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e;
-                    -webkit-transform: translateX(0) translateY(0);
-                            transform: translateX(0) translateY(0);
-                }
-                100% {
-                    -webkit-box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
-                    box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
-                    -webkit-transform: translateX(-8px) translateY(-8px);
-                            transform: translateX(-8px) translateY(-8px);
-                }
-                
-            `;
 
 return (
     <Box
@@ -55,8 +38,11 @@ return (
                     mr:"auto",
                     mt:"1em",
                     borderRadius:"2em",
+                    transition:"1s",
                     '&:hover':{
-                        animation:`${shadowPop} 0.6s both`,
+                        transition:"1s",
+                        boxShadow: "rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+                        transform: "translateX(-8px) translateY(-8px)",
                     },
                     boxShadow: "rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px",
                     cursor:"pointer"
@@ -96,8 +82,11 @@ return (
                     mr:"auto",
                     mt:"1em",
                     borderRadius:"2em",
+                    transition:"1s",
                     '&:hover':{
-                        animation:`${shadowPop} 0.6s both`,
+                        transition:"1s",
+                        boxShadow: "rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+                        transform: "translateX(-8px) translateY(-8px)",
                     },
                     boxShadow: "rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px",
                     cursor:"pointer"
@@ -137,8 +126,11 @@ return (
                     mr:"auto",
                     mt:"1em",
                     borderRadius:"2em",
+                    transition:"1s",
                     '&:hover':{
-                        animation:`${shadowPop} 0.6s both`,
+                        transition:"1s",
+                        boxShadow: "rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+                        transform: "translateX(-8px) translateY(-8px)",
                     },
                     boxShadow: "rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px",
                     cursor:"pointer"

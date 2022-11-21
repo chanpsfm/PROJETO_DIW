@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { Grid, Typography, Container, Box } from '@mui/material';
 import Lottie from 'react-lottie'
-import Animation from "../animations/Animation.json";
+import Animation from '../../animations/Animation.json';
 
 const About = ( { id } ) => {
 

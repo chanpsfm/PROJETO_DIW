@@ -1,9 +1,16 @@
 import * as React from 'react';
-import { Button, Grid, Typography, Container, Box } from '@mui/material';
-import imagem from '../img/imagem'
-import { Link, animateScroll as scroll } from "react-scroll";
+import { Grid, Typography } from '@mui/material';
+import imagem from '../../img/imagem'
+import { Link,  } from "react-scroll";
+
+import { ButtonNavBar } from '../../navBar/styles';
 
 const Home = ({ id }) => {
+
+    const date = new Date();
+
+    const currentYear = date.getFullYear() - 1997;
+
     return (
         <>
             <Grid
@@ -30,18 +37,18 @@ const Home = ({ id }) => {
                 >
                     <Typography 
                         sx={{
-                             fontSize: { xs:"1em" , md:"1.5em"}, 
+                             fontSize: { xs:"1em" , md:"1em"}, 
                              color: "white" 
                         }}
                     >
-                        Digital software solutions
+                        Digital Software Solutions
                     </Typography>
                     <Typography
                         sx={{
                             fontSize: { xs:"0.4em" , md:"0.5em"},
                             color: "white",
                             textAlign: { xs: "justify" , md:"center"},
-                            p: {xs:"1em" , md:"0em"}
+                            p: {xs:"2em" , md:"0em"}
                         }}
                     >
                         A empresa Digital Software
@@ -49,38 +56,28 @@ const Home = ({ id }) => {
                         mercado de automação comercial
                         atuando com o desenvolvimento
                         e suporte do sistema OMEGA
-                        o qual está no mercado a
-                        xx anos automatizando negócios
+                        o qual está no mercado 
+                        a {currentYear} anos automatizando negócios
                         direcionados aos eixos comerciais
                         de varejo, mercados e frigoríficos.
                     </Typography>
-                    <Link
-                        activeClass="active"
-                        to="company"
-                        spy={true}
-                        smooth={true}
-                        offset={-70}
-                        duration={500}
+                    <ButtonNavBar
+                        variant='outlined'
+                        sx={{
+                            color: "white",
+                        }}
                     >
-                        <Button
-                            variant='outlined'
-                            sx={{
-                                color: "white",
-                                mt: { xs: "6em", md: "6em" },
-                                borderColor: "white",
-                                transition: "0.5s",
-                                '&:hover': {
-                                    color: "white",
-                                    backgroundColor: "#d1201a",
-                                    border: "1px solid red",
-                                    transition: "0.5s"
-                                },
-                                width: "10.625em"
-                            }}
+                        <Link
+                            activeClass="active"
+                            to="company"
+                            spy={true}
+                            smooth={true}
+                            offset={-70}
+                            duration={500}
                         >
-                            Saiba mais
-                        </Button>
-                    </Link>
+                            SAIBA MAIS
+                        </Link>
+                    </ButtonNavBar>
                 </Grid>
             </Grid>
         </>

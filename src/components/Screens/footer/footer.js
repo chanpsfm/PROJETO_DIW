@@ -1,13 +1,13 @@
 import * as React from 'react';
 
-import { Link, animateScroll as scroll } from "react-scroll";
+import { Link,} from "react-scroll";
 
 import { Grid, Typography, Box } from '@mui/material';
 
-import { Facebook as FacebookIcon } from '../style-icon-svg';
-import { Instagram as InstagramIcon } from '../style-icon-svg';
-import { WhatsApp as WhatsAppIcon } from '../style-icon-svg';
-import { MapPin } from '../style-icon-svg';
+import { Facebook as FacebookIcon } from '../../style-icon-svg';
+import { Instagram as InstagramIcon } from '../../style-icon-svg';
+import { WhatsApp as WhatsAppIcon } from '../../style-icon-svg';
+import { MapPin } from '../../style-icon-svg';
 
 import {Link as Links} from '@mui/material';
 
@@ -16,17 +16,17 @@ const Footer = ( {id} ) => {
   const date = new Date();
 
   const currentYear = date.getFullYear();
-  console.log(currentYear); //2022
 
   return (
     <Box id={id}>
       <Grid
         container spacing={3}
+        maxWidth="xl"
         sx={{ 
           color: "white", 
           backgroundColor:"#191918",
           textAlign: "center",  
-          py:"5em",
+          py:"4em",
         }}
       >
         <Grid  item md={3} xs={12}>
@@ -181,7 +181,7 @@ const Footer = ( {id} ) => {
           >
             Redes Sociais
           </Typography>
-          <a href="https://www.facebook.com/digitalsoftwaresolutionssfs"
+          <Links href="https://www.facebook.com/digitalsoftwaresolutionssfs"
             sx={{
               color:"inherit"
             }}
@@ -193,8 +193,8 @@ const Footer = ( {id} ) => {
                 mr:"1em"
               }}
             />
-          </a>
-          <a href="https://www.instagram.com/digital_softwaresolutions/"
+          </Links>
+          <Links href="https://www.instagram.com/digital_softwaresolutions/"
             sx={{
               color:"inherit"
             }}
@@ -205,8 +205,8 @@ const Footer = ( {id} ) => {
                 mr:"1em"
               }}
             />
-          </a>
-          <a href="https://whats.link/digitalsoftwaresolutions"
+          </Links>
+          <Links href="https://whats.link/digitalsoftwaresolutions"
             sx={{
               color:"inherit"
             }}
@@ -217,7 +217,7 @@ const Footer = ( {id} ) => {
                 mr:"1em"
               }}
             />
-          </a>
+          </Links>
         </Grid>
       </Grid>  
       <Grid
