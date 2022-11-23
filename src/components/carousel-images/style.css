@@ -13,10 +13,11 @@
 }
 .rec-arrow {
     background-color: transparent !important;
-    box-shadow: 0 0 1px 3px #921612 !important;
+    box-shadow: 0 0 1px 3px transparent !important;
     transition: all 0.3s ease;
-    color:#921612 !important;
+    color: gray  !important;
 }
 .rec-arrow:hover:not(:disabled) {
     transform: scale(1.2);
+    color: #921612 !important;
 }

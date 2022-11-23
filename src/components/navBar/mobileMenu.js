@@ -1,6 +1,8 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import { Container } from './styles';
 
+import { Typography } from '@mui/material';
+
 import { IoClose } from 'react-icons/io5';
 
 import { useEffect } from 'react';
@@ -26,7 +28,9 @@ export const MenuMobile = ({ menuIsVisible, setMenuIsVisible }) => {
           duration={500}
           onClick={() => setMenuIsVisible(false)}
         >
-          HOME
+          <Typography sx={{ cursor:"pointer" }}>
+            HOME
+          </Typography>
         </Link>
         <Link
           activeClass="active"
@@ -37,7 +41,9 @@ export const MenuMobile = ({ menuIsVisible, setMenuIsVisible }) => {
           duration={500}
           onClick={() => setMenuIsVisible(false)}
         >
-          SOBRE
+          <Typography sx={{ cursor:"pointer" }}>
+              SOBRE
+          </Typography>
         </Link>
         <Link
           activeClass="active"
@@ -48,7 +54,9 @@ export const MenuMobile = ({ menuIsVisible, setMenuIsVisible }) => {
           duration={500}
           onClick={() => setMenuIsVisible(false)}
         >
-          PRODUTO
+          <Typography sx={{ cursor:"pointer" }}>
+            PRODUTO
+          </Typography>
         </Link>
         <Link
           activeClass="active"
@@ -59,7 +67,9 @@ export const MenuMobile = ({ menuIsVisible, setMenuIsVisible }) => {
           duration={500}
           onClick={() => setMenuIsVisible(false)}
         >
-          METODOLOGIA
+          <Typography sx={{ cursor:"pointer" }}>
+            METODOLOGIA
+          </Typography>
         </Link>
         <Link
           activeClass="active"
@@ -71,7 +81,9 @@ export const MenuMobile = ({ menuIsVisible, setMenuIsVisible }) => {
           onClick={() => setMenuIsVisible(false)}
 
         >
-          CONTATO
+          <Typography sx={{ cursor:"pointer" }}>
+            CONTATO
+          </Typography>
         </Link>
       </nav>
     </Container>

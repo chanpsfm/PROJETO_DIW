@@ -3,7 +3,9 @@ import React from "react";
 import Carousel from "react-elastic-carousel";
 
 import {
-  Box, Typography
+  Box, 
+  Typography,
+  Container
 } from "@mui/material";
 
 import cliente1 from "../img/imgClient/cliente1.png";
@@ -43,9 +45,6 @@ export const CarrousselImages = (props) => {
       transform: 'scale(1.1)',
     }
   };
-
-  
-
   return (
     <Box
       sx={{
@@ -60,22 +59,24 @@ export const CarrousselImages = (props) => {
           fontSize:"2em",
           textAlign:"center",
           fontWeight:"bold",
-          color:"#921612",
+          color:"#d1201a",
         }}
       >
         Alguns de nossos clientes
       </Typography>
-      <Carousel breakPoints={breakPoints}>
-        <Box sx={imgStyled} component="img" src={cliente1} />
-        <Box sx={imgStyled} component="img" src={cliente2} />
-        <Box sx={imgStyled} component="img" src={cliente3} />
-        <Box sx={imgStyled} component="img" src={cliente5} />
-        <Box sx={imgStyled} component="img" src={cliente6} />
-        <Box sx={imgStyled} component="img" src={cliente7} />
-        <Box sx={imgStyled} component="img" src={cliente8} />
-        <Box sx={imgStyled} component="img" src={cliente9} />
-        <Box sx={imgStyled} component="img" src={cliente11} />
-      </Carousel>
+      <Container>
+        <Carousel breakPoints={breakPoints}>
+          <Box sx={imgStyled} component="img" src={cliente1} />
+          <Box sx={imgStyled} component="img" src={cliente2} />
+          <Box sx={imgStyled} component="img" src={cliente3} />
+          <Box sx={imgStyled} component="img" src={cliente5} />
+          <Box sx={imgStyled} component="img" src={cliente6} />
+          <Box sx={imgStyled} component="img" src={cliente7} />
+          <Box sx={imgStyled} component="img" src={cliente8} />
+          <Box sx={imgStyled} component="img" src={cliente9} />
+          <Box sx={imgStyled} component="img" src={cliente11} />
+        </Carousel>
+      </Container>
     </Box>
   );
 }

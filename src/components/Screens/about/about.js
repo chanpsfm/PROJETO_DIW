@@ -24,34 +24,29 @@ const About = ( { id } ) => {
     >
         <Container>
             <Grid 
-            container spacing={2}
-            sx={{
-                mt:"5em"
-            }}
+                container
+                spacing={2}
+                sx={{
+                    mt:"5em",
+                }}
             >
                 <Typography
-                title="empresa"
-                ></Typography>
+                    title="empresa"
+                />
                 <Grid
                     item xs={12} md={7}
                     sx={{
                     }}
                 >
                     <Box 
-                        sx={{
-                            mr:{ xs:"0" , md:"5em" }
-                        }}
+                        sx={{ mr:{ xs:"0", md:"5em" } }}
                     >
-                        <Lottie 
-                        options={defaultOptions}
-                        />
+                        <Lottie options={defaultOptions} />
                     </Box>
                 </Grid>
                 <Grid 
                     item xs={12} md={5}
-                    sx={{
-                       mt: '1em',
-                    }}
+                    sx={{ mt: '1em' }}
                 >
                     <Typography 
                         sx={{
@@ -59,7 +54,7 @@ const About = ( { id } ) => {
                             textAlign:"",
                             fontWeight:"bold",
                             color:"#921612",
-                            mt:{ xs:"0em" , md:"2.3em"}
+                            mt:{ xs:"0em", md:"2.3em"}
                         }}
                     > 
                         Saiba mais sobre nós
@@ -70,7 +65,7 @@ const About = ( { id } ) => {
                             textAlign:"justify",
                             mb: { xs:"0em" , md: "3em"},
                             color:"#515554",
-                            mt:{xs:"0em" , md:"1em"}
+                            mt:{xs:"0em", md:"1em"}
                         }}
                     >
                         A Digital Software Solutions 
@@ -81,7 +76,6 @@ const About = ( { id } ) => {
                         documentações fiscais, entre outros.
                     </Typography>
                 </Grid>
-                
         </Grid>
      </Container>
     </Box>

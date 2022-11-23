@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Grid, Typography } from '@mui/material';
+import { Grid, Typography, Container } from '@mui/material';
 import imagem from '../../img/imagem'
 import { Link,  } from "react-scroll";
 
@@ -21,7 +21,7 @@ const Home = ({ id }) => {
                     backgroundSize: "cover",
                     m:"0em",
                     width:"100%",
-                    p:"0em",
+                    heigth:"100vh",
                     mt:"-1em"
                 }}
             >
@@ -43,24 +43,26 @@ const Home = ({ id }) => {
                     >
                         Digital Software Solutions
                     </Typography>
-                    <Typography
-                        sx={{
-                            fontSize: { xs:"0.4em" , md:"0.5em"},
-                            color: "white",
-                            textAlign: { xs: "justify" , md:"center"},
-                            p: {xs:"2em" , md:"0em"}
-                        }}
-                    >
-                        A empresa Digital Software
-                        Solutions está integrada no
-                        mercado de automação comercial
-                        atuando com o desenvolvimento
-                        e suporte do sistema OMEGA
-                        o qual está no mercado 
-                        a {currentYear} anos automatizando negócios
-                        direcionados aos eixos comerciais
-                        de varejo, mercados e frigoríficos.
-                    </Typography>
+                    <Container>
+                        <Typography
+                            sx={{
+                                fontSize: { xs:"0.4em" , md:"0.5em"},
+                                color: "white",
+                                textAlign: { xs: "justify" , md:"justify"},
+                                p: {xs:"2em" , md:"0em"},
+                            }}
+                        >
+                            A empresa Digital Software
+                            Solutions está integrada no
+                            mercado de automação comercial
+                            atuando com o desenvolvimento
+                            e suporte do sistema OMEGA
+                            o qual está no mercado 
+                            a {currentYear} anos automatizando negócios
+                            direcionados aos eixos comerciais
+                            de varejo, mercados e frigoríficos.
+                        </Typography>
+                    </Container>
                     <ButtonNavBar
                         variant='outlined'
                         sx={{
