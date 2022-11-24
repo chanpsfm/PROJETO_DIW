@@ -17,7 +17,7 @@ export const MenuMobile = ({ menuIsVisible, setMenuIsVisible }) => {
 
   return (
     <Container isVisible={menuIsVisible} >
-      <IoClose size={45} onClick={() => setMenuIsVisible(false)} />
+      <IoClose size={45} onClick={() => setMenuIsVisible(false)}/>
       <nav>
         <Link
           activeClass="active"

@@ -29,7 +29,7 @@ return (
                 justifyContent="center"
                 sx={{
                     textAlign:"center",
-                    p: {xs:"5em", md:"0em"},
+                    p: {xs:"2em", md:"0em"},
                 }}
             >
                 <Grid

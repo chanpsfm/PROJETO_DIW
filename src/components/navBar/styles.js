@@ -122,7 +122,7 @@ width: 50px;
 height: 50px;
 background: none;
 border: none;
-color: #66666f;
+color: white;
 font-size: 3em;
 cursor: pointer;
 padding: 0;

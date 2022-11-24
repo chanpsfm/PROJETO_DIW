@@ -23,8 +23,8 @@ import './style.css';
 const breakPoints = [
   { width: 1, itemsToShow: 1 },
   { width: 100, itemsToShow: 1, itemsToScroll: 1 },
-  { width: 150, itemsToShow: 2 },
-  { width: 300, itemsToShow: 4 }
+  { width: 150, itemsToShow: 1 },
+  { width: 300, itemsToShow: 3 }
 ];
 
 export const CarrousselImages = (props) => {
